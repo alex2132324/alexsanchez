@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Pàgina de suport tècnic D3</title>
+    <link rel="stylesheet" type="text/css" href="D3.css"/>
+</head>
+
+<body>
+    <header>
+        <div style="text-align: center;">
+        <img src="Imagen portada.png" alt="Ejemplo">
+        </div>
+        <h1 style="text-align: center;">Sistema de Gestió d'Equips TIC</h1>
+        <h2 style="text-align: center;">ElectroTech - Desenvolupat per Aperture Consulting</h2>
+    </header>
+
+        <h3 style="text-align: center;">Què és i per què existeix</h3>
+        <p>Això és una pàgina web creada per l'Equip tècnic i que serveix per fer sol·licituds de material, r
+            etornar el material o també informar-nos d'avaries que s'han de solucionar.</p>
+
+        <h3 style="text-align: center;">Qui pot utilitzar-lo</h3>
+        <p>Aquesta pàgina web només és d'ús exclusiu de la gent que treballa en 
+            l'empresa per fer arribar-nos la informació millor.</p>
+
+        <button id="toggleBtn">☰ Menú</button>
+
+  
+  <nav id="sidebar">
+    <ul>
+      <li><a href="#seccio1">Com sol·licitar un equip</a></li>
+      <li><a href="#seccio2">Com retornar un equip</a></li>
+      <li><a href="#seccio3">Guia d'avaries</a></li>
+      <li><a href="#seccio4">Com reportar un problema</a></li>
+      <li><a href="#seccio5">Contacta'ns</a></li>
+      <li><a href="#seccio6">Manuals</a></li>
+    </ul>
+  </nav>
+
+ 
+  <div id="content">
+    <section id="seccio1">
+      <h2>Com sol·licitar un equip</h2>
+      <ul>
+            <li><p>1. Omple el formulari de sol·licitud</p></li>
+            <li><p>2. Espera l'aprovació automàtica del sistema</p></li>
+            <li><p>3. Recull l'equip assignat al magatzem</p></li>
+            <li><p>4. Retorna'l abans de la data límit</p></li>
+        </ul>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdB0YT2GX-4i_pOAmuA_g3RGlMvReTBi_ZwS0m1K9OPQMF_5Q/viewform?usp=header" class="btn">Ir al enlace</a>
+    </section>
+
+
+
+
+
+    <section id="seccio2">
+      <h2>Com retornar un equip</h2>
+        <ul>
+            <li><p>1. Omple el formulari de retornada</p></li>
+            <li><p>2. Indica l'estat de l'equip honestament</p></li>
+            <li><p>3. Lliura l'equip al magatzem</p></li>
+        </ul>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfxB7eo01Xu-7hgQdEkkGnGkMTDI27Vd0E90b4VGI3Z5kS03g/viewform?usp=header" class="btn">Ir al enlace</a>
+    </section>
+
+
+
+
+    <section id="seccio3">
+      <h2>Com reportar un problema</h2>
+       <ul>
+            <li><p>1. Identifica el codi de l'equip (etiqueta adhesiva)</p></li>
+            <li><p>2. Omple el formulari descrivint el problema</p></li>
+            <li><p>3. El departament IT revisarà el cas</p></li>
+            <li><p>4. Rebràs informació sobre la reparació</p></li>
+       </ul>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUCCIMFkFoOdpm3LTrGipcVJUJi5w-GIUydSgqMjDhzwwKtQ/viewform?usp=header" class="btn">Ir al enlace</a>
+    </section>
+
+
+
+    <section id="seccio4">
+      <h2>Preguntes Freqüents</h2>
+      <h3>Quants equips puc tenir simultàniament?</h3>
+      <p>Màxim 2 equips en préstec simultàniament.</p>
+      <h3>Què faig si necessito més temps?</h3>
+      <p>Contacta amb david.martin@electrotech.cat per sol·licitar extensió.</p>
+      <h3>Com sé si un equip està disponible?</h3>
+      <p>El sistema valida automàticament la disponibilitat quan sol·licites.</p>
+      <h3>Què passa si retorno un equip avariat?</h3>
+      <p>Indica l'estat real al formulari. No hi ha penalització per danys normals d'ús.</p>
+    </section>
+
+
+
+
+
+    <section id="seccio5">
+      <h2>Contacta'ns</h2>
+      <ul>
+        <li>Responsable IT: David Martín</li>
+        <li>Email: david.martin@electrotech.cat</li>
+        <li>Telèfon intern: Ext. 301</li>
+      </ul>
+    </section>
+
+    <section id="seccio6">
+      <h2>Manuals</h2>
+      <h3>Per si teniu dubtes</h3>
+      <a href="Manual Dashboard.html" class="boton">Manual DashBoard</a>
+      <a href="Manual Sistema.html" class="boton">Manual introducció al sistema</a>
+      <a href="Manual d’avaries" class="boton">Manual d´avaries</a>
+      <a href="Manual Prestecs.html" class="boton">Manual Prestecs</a>
+      <a href="Manual Manteniment de sistema.html" class="boton">Manual Manteniment de sistema</a>
+    </section>
+
+
+  </div>
+
+  <script>
+    const sidebar = document.getElementById('sidebar');
+    const toggleBtn = document.getElementById('toggleBtn');
+
+    toggleBtn.addEventListener('click', () => {
+      sidebar.classList.toggle('closed');
+    });
+  </script>
+
+
+<footer>
+    <p>© 2025 Aperture Consulting</p>
+    <p>Sistema desenvolupat per D3</p>
+</footer>
+
+</body>

@@ -1,0 +1,116 @@
+header {
+
+    background-color: #667eea;
+}
+
+p {
+    color: #333;
+    font-style: sans-serif;
+    font-size: 14pt;
+}
+
+h1 {
+    font-style: sans-serif;
+    font-size: 30pt;
+    font-weight: bold;
+}
+
+#sidebar {
+      width: 200px;
+      background-color: #333;
+      color: white;
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      padding-top: 20px;
+      transition: transform 0.3s ease; 
+    }
+
+    #sidebar ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    #sidebar ul li {
+      margin: 15px 0;
+    }
+
+    #sidebar ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 8px;
+      display: block;
+    }
+
+    #sidebar ul li a:hover {
+      background-color: #575757;
+    }
+
+    
+    #content {
+      margin-left: 200px;
+      padding: 20px;
+      transition: margin-left 0.3s ease;
+    }
+
+   
+    .closed {
+      transform: translateX(-200px);
+    }
+
+    .closed + #content {
+      margin-left: 0;
+    }
+
+    
+    #toggleBtn {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      background: #444;
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      z-index: 1000; 
+    }
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007BFF; 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+  }
+
+  .btn:hover {
+    background-color: #0056b3; 
+  }
+
+  footer {
+      background-color: #727272;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+.boton {
+      display: inline-block;
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+      background-color: #007BFF;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .boton:hover {
+      background-color: #0056b3;
+    }
